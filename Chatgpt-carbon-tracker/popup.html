@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ChatGPT Carbon Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Carbon Tracker</h1>
+  <div class="stat">
+    <span class="label">Prompts Sent:</span>
+    <span id="prompt-count" class="value">0</span>
+  </div>
+  <div class="stat">
+    <span class="label">Total Emissions:</span>
+    <span id="carbon-count" class="value">0.0</span>
+    <span class="unit">g CO2e</span>
+  </div>
+  <button id="reset-button">Reset Count</button>
+  <p class="disclaimer">
+    *Based on an estimate of <strong>0.3g CO2e</strong> per query. This is not an exact value.
+  </p>
+  <script src="popup.js"></script>
+</body>
+</html>
